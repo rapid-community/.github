@@ -1,4 +1,4 @@
-<p align="left"><a href="https://github.com/rapid-community"><img src="https://github.com/rapid-community/.github/blob/main/profile/rapid-logo.png" alt="RapidOS logo" width="75"/></a></p>
+<p align="left"><a href="https://github.com/rapid-community"><img src="https://github.com/rapid-community/.github/blob/main/profile/logo.png" alt="RapidOS logo" width="75"/></a></p>
 
 ### Rapid Community
 #### Straightforward Windows Tweaks
