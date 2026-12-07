@@ -8,7 +8,7 @@ Our tools focus on stability and speed, helping your PC run smoother without any
 
 #### **Find Us Here:**
 - 🌐 **[Website](https://rapid-community.ru)** - Check out what we're up to.
-- 📖 **[Docs](https://docs.rapid-community.ru)** - Useful guides to get you going.
+- 📖 **[Docs](https://rapid-community.ru/docs)** - Useful guides to get you going.
 - ⬇️ **[Download](https://rapid-community.ru/download)** - Grab RapidOS here.
 - 💬 **[Discord](https://dsc.gg/rapid-community)** - Have a natter with the community.
 
